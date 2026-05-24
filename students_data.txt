@@ -1,0 +1,15 @@
+S|STU001|Ava Johnson|20|Computer Science|3|3.64
+C|CS201|Data Structures|3|88
+C|CS210|Algorithms|3|91
+C|MATH220|Linear Algebra|3|79
+END
+S|STU002|Liam Carter|22|Mechanical Engineering|4|3.30
+C|ME301|Thermodynamics|3|84
+C|ME305|Fluid Mechanics|3|80
+C|PHY210|Engineering Physics|4|76
+END
+S|STU003|Noah Smith|19|Business Administration|2|3.80
+C|BUS110|Principles of Management|3|92
+C|BUS120|Marketing Fundamentals|3|87
+C|ACC101|Financial Accounting|3|90
+END
